@@ -1,0 +1,20 @@
+Hodoscope peak candidate summary
+Input: data/intADC_14408_14409_14410.root
+Tree: peakADC
+Entries: 10094
+
+peakADC1
+  histogram: bins=220, range=[-80, 430]
+  local maximum search: maxPeaks=8, halfWindow=3, threshold=0.04
+  candidates: 13.8864 37.0682 67.2045 95.0227 122.841 157.614 183.114 208.614
+
+peakADC2
+  histogram: bins=220, range=[-60, 330]
+  local maximum search: maxPeaks=8, halfWindow=3, threshold=0.04
+  candidates: 11.7955 31.2955 56.1136 75.6136 102.205 114.614 125.25 128.795
+
+peakADC3
+  histogram: bins=220, range=[-70, 240]
+  local maximum search: maxPeaks=8, halfWindow=3, threshold=0.04
+  candidates: 13.8409 27.9318 49.0682 64.5682 81.4773 82.8864 99.7955 102.614
+

@@ -1,0 +1,37 @@
+Gaussian + Landau-tail peak distance summary
+Input: outputs/gaussian_plus_tail/gaussian_plus_tail_fits.root
+Distances use Gaussian peak means only; Landau tail is excluded.
+
+peakADC1
+  peak 1: mean=14.7223, sigma=8.112
+  peak 2: mean=37.4166, sigma=7.20274
+  peak 3: mean=66.2685, sigma=9.3451
+  peak 4: mean=94.7658, sigma=7.75602
+  peak 5: mean=122.477, sigma=10.0117
+  peak 6: mean=153.039, sigma=11.0649
+  selected Gaussian distances shown in PNG
+  distance peak 2 -> 3: 28.8519
+  distance peak 3 -> 4: 28.4973
+  distance peak 4 -> 5: 27.7113
+
+peakADC2
+  peak 1: mean=15.2144, sigma=8.16366
+  peak 2: mean=32.777, sigma=6.1402
+  peak 3: mean=54.1362, sigma=7.25479
+  peak 4: mean=78.2589, sigma=8.38191
+  peak 5: mean=101.629, sigma=6.72034
+  selected Gaussian distances shown in PNG
+  distance peak 2 -> 3: 21.3592
+  distance peak 3 -> 4: 24.1227
+  distance peak 4 -> 5: 23.3702
+
+peakADC3
+  peak 1: mean=26.866, sigma=12
+  peak 2: mean=47.0477, sigma=5.38535
+  peak 3: mean=63.6714, sigma=6.59381
+  peak 4: mean=83.9341, sigma=8.34124
+  selected Gaussian distances shown in PNG
+  distance peak 1 -> 2: 20.1817
+  distance peak 2 -> 3: 16.6237
+  distance peak 3 -> 4: 20.2627
+

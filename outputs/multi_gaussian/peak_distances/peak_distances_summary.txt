@@ -1,0 +1,40 @@
+Fitted peak distance summary
+Input: outputs/multi_gaussian/multi_gaussian_fits.root
+
+peakADC1
+  peak 1: mean=14.707, sigma=8.10091
+  peak 2: mean=37.4231, sigma=7.21489
+  peak 3: mean=66.2178, sigma=9.28871
+  peak 4: mean=94.7795, sigma=7.75968
+  peak 5: mean=122.262, sigma=9.43719
+  peak 6: mean=151.687, sigma=9.88346
+  peak 7: mean=171.625, sigma=40
+  selected distances shown in PNG
+  distance peak 2 -> 3: 28.7947
+  distance peak 3 -> 4: 28.5617
+  distance peak 4 -> 5: 27.4827
+
+peakADC2
+  peak 1: mean=15.2517, sigma=8.18139
+  peak 2: mean=32.7337, sigma=6.09215
+  peak 3: mean=54.2008, sigma=7.35688
+  peak 4: mean=77.8273, sigma=7.77437
+  peak 5: mean=101.172, sigma=6.38496
+  peak 6: mean=121.5, sigma=27.2743
+  selected distances shown in PNG
+  distance peak 2 -> 3: 21.467
+  distance peak 3 -> 4: 23.6266
+  distance peak 4 -> 5: 23.3444
+
+peakADC3
+  peak 1: mean=27.8328, sigma=12.6804
+  peak 2: mean=46.9748, sigma=4.9101
+  peak 3: mean=63.6688, sigma=7.02944
+  peak 4: mean=83.1615, sigma=5.48238
+  peak 5: mean=93.735, sigma=19.7293
+  peak 6: mean=114.92, sigma=40
+  selected distances shown in PNG
+  distance peak 1 -> 2: 19.142
+  distance peak 2 -> 3: 16.6941
+  distance peak 3 -> 4: 19.4927
+

@@ -1,0 +1,47 @@
+Hodoscope Gaussian + Landau-tail fit summary
+Input: data/intADC_14408_14409_14410.root
+Tree: peakADC
+Entries: 10094
+
+peakADC1
+  plot histogram: bins=220, range=[-80, 430]
+  fit histogram: bins=220, range=[-80, 430]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+gaus(12)+gaus(15)+landau(18)
+  chi2/ndf: 162.23 / 123 = 1.31894
+  Gaussian 1: A=58.0913 +/- 3.39045, mean=14.7223 +/- 0.603137, sigma=8.112 +/- 0.479881
+  Gaussian 2: A=159.524 +/- 6.1564, mean=37.4166 +/- 0.355253, sigma=7.20274 +/- 0.372058
+  Gaussian 3: A=225.706 +/- 7.03199, mean=66.2685 +/- 0.338548, sigma=9.3451 +/- 0.560692
+  Gaussian 4: A=236.725 +/- 7.30158, mean=94.7658 +/- 0.379534, sigma=7.75602 +/- 0.608536
+  Gaussian 5: A=168.277 +/- 6.95962, mean=122.477 +/- 0.662321, sigma=10.0117 +/- 1.26481
+  Gaussian 6: A=96.3044 +/- 3.48968, mean=153.039 +/- 1.19943, sigma=11.0649 +/- 2.63989
+  Landau tail: A=254.975 +/- 31.4225, mpv=185.058 +/- 3.60644, sigma=9.43723 +/- 0.496206
+  plot: outputs/gaussian_plus_tail/peakADC1_gaus_tail.png
+  root objects: outputs/gaussian_plus_tail/gaussian_plus_tail_fits.root/peakADC1
+
+peakADC2
+  plot histogram: bins=402, range=[-60, 330]
+  fit histogram: bins=226, range=[-40, 180]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+gaus(12)+landau(15)
+  chi2/ndf: 186.827 / 183 = 1.02091
+  Gaussian 1: A=37.7728 +/- 2.49279, mean=15.2144 +/- 1.50705, sigma=8.16366 +/- 1.04249
+  Gaussian 2: A=83.1991 +/- 4.91315, mean=32.777 +/- 0.573706, sigma=6.1402 +/- 0.561235
+  Gaussian 3: A=118.992 +/- 3.73362, mean=54.1362 +/- 0.401067, sigma=7.25479 +/- 0.572108
+  Gaussian 4: A=111.841 +/- 3.46544, mean=78.2589 +/- 0.445797, sigma=8.38191 +/- 0.761984
+  Gaussian 5: A=77.2013 +/- 3.53742, mean=101.629 +/- 0.64964, sigma=6.72034 +/- 0.815357
+  Landau tail: A=228.079 +/- 10.3632, mpv=125.403 +/- 1.79303, sigma=8.70823 +/- 0.579688
+  plot: outputs/gaussian_plus_tail/peakADC2_gaus_tail.png
+  root objects: outputs/gaussian_plus_tail/gaussian_plus_tail_fits.root/peakADC2
+
+peakADC3
+  plot histogram: bins=351, range=[-70, 240]
+  fit histogram: bins=221, range=[-40, 155]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+landau(12)
+  chi2/ndf: 232.943 / 181 = 1.28698
+  Gaussian 1: A=97.5225 +/- 2.51767, mean=26.866 +/- 0.372747, sigma=12 +/- 0.106506
+  Gaussian 2: A=103.361 +/- 6.06934, mean=47.0477 +/- 0.599812, sigma=5.38535 +/- 0.489268
+  Gaussian 3: A=115.527 +/- 7.16738, mean=63.6714 +/- 0.675589, sigma=6.59381 +/- 0.979072
+  Gaussian 4: A=72.4105 +/- 3.13887, mean=83.9341 +/- 0.927584, sigma=8.34124 +/- 2.24581
+  Landau tail: A=168.943 +/- 29.661, mpv=106.185 +/- 3.53472, sigma=6.25248 +/- 0.330995
+  plot: outputs/gaussian_plus_tail/peakADC3_gaus_tail.png
+  root objects: outputs/gaussian_plus_tail/gaussian_plus_tail_fits.root/peakADC3
+

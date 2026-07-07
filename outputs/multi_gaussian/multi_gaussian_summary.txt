@@ -1,0 +1,51 @@
+Hodoscope multi-Gaussian fit summary
+Input: data/intADC_14408_14409_14410.root
+Tree: peakADC
+Entries: 10094
+
+peakADC1
+  plot histogram: bins=220, range=[-80, 430]
+  fit histogram: bins=220, range=[-80, 430]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+gaus(12)+gaus(15)+gaus(18)
+  chi2/ndf: 170.898 / 123 = 1.38942
+  peak 1: A=58.065 +/- 3.90683, mean=14.707 +/- 1.03075, sigma=8.10091 +/- 0.821964
+  peak 2: A=159.428 +/- 6.37767, mean=37.4231 +/- 0.439326, sigma=7.21489 +/- 0.522657
+  peak 3: A=224.543 +/- 7.36834, mean=66.2178 +/- 0.380196, sigma=9.28871 +/- 0.575573
+  peak 4: A=231.427 +/- 7.74497, mean=94.7795 +/- 0.405096, sigma=7.75968 +/- 0.584964
+  peak 5: A=150.458 +/- 6.05498, mean=122.262 +/- 0.676123, sigma=9.43719 +/- 1.06698
+  peak 6: A=57.8508 +/- 4.90761, mean=151.687 +/- 1.64921, sigma=9.88346 +/- 2.14847
+  peak 7: A=42.237 +/- 1.65988, mean=171.625 +/- 1.90155, sigma=40 +/- 1.21508
+  plot: outputs/multi_gaussian/peakADC1_multigaus.png
+
+  root objects: outputs/multi_gaussian/multi_gaussian_fits.root/peakADC1
+
+peakADC2
+  plot histogram: bins=402, range=[-60, 330]
+  fit histogram: bins=226, range=[-40, 180]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+gaus(12)+gaus(15)
+  chi2/ndf: 208.519 / 183 = 1.13945
+  peak 1: A=37.8387 +/- 2.47558, mean=15.2517 +/- 1.52149, sigma=8.18139 +/- 1.04308
+  peak 2: A=82.8525 +/- 4.98471, mean=32.7337 +/- 0.571692, sigma=6.09215 +/- 0.552048
+  peak 3: A=117.859 +/- 3.72223, mean=54.2008 +/- 0.381113, sigma=7.35688 +/- 0.570525
+  peak 4: A=102.181 +/- 3.58632, mean=77.8273 +/- 0.440913, sigma=7.77437 +/- 0.642529
+  peak 5: A=50.3758 +/- 3.24587, mean=101.172 +/- 0.645459, sigma=6.38496 +/- 0.708129
+  peak 6: A=36.4571 +/- 1.3427, mean=121.5 +/- 0.482369, sigma=27.2743 +/- 0.885241
+  plot: outputs/multi_gaussian/peakADC2_multigaus.png
+
+  root objects: outputs/multi_gaussian/multi_gaussian_fits.root/peakADC2
+
+peakADC3
+  plot histogram: bins=351, range=[-70, 240]
+  fit histogram: bins=221, range=[-40, 155]
+  formula: gaus(0)+gaus(3)+gaus(6)+gaus(9)+gaus(12)+gaus(15)
+  chi2/ndf: 223.286 / 178 = 1.25442
+  peak 1: A=97.054 +/- 2.37954, mean=27.8328 +/- 0.680129, sigma=12.6804 +/- 0.401373
+  peak 2: A=92.5067 +/- 7.45784, mean=46.9748 +/- 0.531973, sigma=4.9101 +/- 0.451606
+  peak 3: A=105.708 +/- 4.04781, mean=63.6688 +/- 0.476613, sigma=7.02944 +/- 0.796112
+  peak 4: A=40.3807 +/- 3.65432, mean=83.1615 +/- 0.851477, sigma=5.48238 +/- 0.924254
+  peak 5: A=34.233 +/- 1.86235, mean=93.735 +/- 12.72, sigma=19.7293 +/- 1.28806
+  peak 6: A=3.87256 +/- 1.03699, mean=114.92 +/- 18.9644, sigma=40 +/- 28.2884
+  plot: outputs/multi_gaussian/peakADC3_multigaus.png
+
+  root objects: outputs/multi_gaussian/multi_gaussian_fits.root/peakADC3
+

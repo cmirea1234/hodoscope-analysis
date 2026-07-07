@@ -1,0 +1,39 @@
+Peak spacing calibration summary
+ADC_peak = pedestal + gain * peak_index
+
+peakADC1 multi_gaussian
+  runs: 31
+  gain mean/RMS: 28.8166 / 0.936513
+  pedestal mean/RMS: -19.7171 / 1.74861
+  residual RMS mean/RMS: 2.08695 / 1.61256
+
+peakADC1 gaussian_plus_tail
+  runs: 31
+  gain mean/RMS: 28.694 / 0.871343
+  pedestal mean/RMS: -19.3337 / 1.23414
+  residual RMS mean/RMS: 1.3474 / 0.257651
+
+peakADC2 multi_gaussian
+  runs: 31
+  gain mean/RMS: 23.1842 / 0.772459
+  pedestal mean/RMS: -14.1806 / 1.34333
+  residual RMS mean/RMS: 2.17485 / 1.56642
+
+peakADC2 gaussian_plus_tail
+  runs: 31
+  gain mean/RMS: 23.1883 / 0.663421
+  pedestal mean/RMS: -14.1578 / 1.30967
+  residual RMS mean/RMS: 1.70723 / 0.760475
+
+peakADC3 multi_gaussian
+  runs: 31
+  gain mean/RMS: 18.4546 / 0.674047
+  pedestal mean/RMS: -9.20043 / 3.50802
+  residual RMS mean/RMS: 2.36957 / 1.40088
+
+peakADC3 gaussian_plus_tail
+  runs: 31
+  gain mean/RMS: 18.3023 / 0.476312
+  pedestal mean/RMS: -8.68461 / 3.02218
+  residual RMS mean/RMS: 1.52189 / 0.462161
+

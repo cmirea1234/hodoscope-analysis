@@ -1,0 +1,14 @@
+# Raw ROOT data and generated ROOT fit products are kept outside Git.
+data/*.root
+outputs/**/*.root
+outputs/**/*.png
+
+# Per-run generated plots are reproducible and can grow quickly.
+outputs/runs/
+
+# Local experiment notes can contain machine paths or run listings.
+notes/
+
+# Local/runtime noise.
+*.log
+.DS_Store
